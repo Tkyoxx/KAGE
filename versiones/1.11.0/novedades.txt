@@ -1,0 +1,2 @@
+Ahora KAGE te avisa con este cartel cada vez que se actualiza, y te cuenta qué hay de nuevo.
+Si una versión nueva hiciera cerrar el juego, vuelve sola a la anterior y también te lo dice.
